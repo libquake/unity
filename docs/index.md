@@ -8,7 +8,7 @@ Edit the map in [TrenchBroom](https://trenchbroom.github.io), save, and Unity re
 
 | | |
 |---|---|
-| Unity | 2021.1 or newer |
+| Unity | 2022.3 LTS or newer |
 | Render pipelines | built-in, URP, HDRP (no baked lightmap shader on HDRP) |
 | Platforms | the importer runs in the editor on Windows, macOS and Linux, the result is plain Unity assets |
 

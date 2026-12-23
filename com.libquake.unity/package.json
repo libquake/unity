@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "displayName": "LibQuake",
   "description": "Quake map and WAD importer based on libquake",
-  "unity": "2021.1",
-  "unityRelease": "0b5",
+  "unity": "2022.3",
   "documentationUrl": "https://libquake.github.io/unity/",
   "licensesUrl": "https://github.com/libquake/unity/blob/main/LICENSE",
   "keywords": [

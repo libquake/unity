@@ -8,9 +8,9 @@
 </p>
 
 Supported Unity Versions:
-* 2021.x
-* 2022.x
+* 2022.3 LTS
 * 2023.x
+* Unity 6
 
 Supported Render Pipelines:
 * Base
